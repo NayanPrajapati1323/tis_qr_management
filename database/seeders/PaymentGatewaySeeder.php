@@ -18,8 +18,8 @@ class PaymentGatewaySeeder extends Seeder
                 'title' => 'Stripe',
                 'name' => 'stripe',
                 'config' => json_encode([
-                    'secret_key' => 'sk_test_AC8LYQ8cVN0RNGdhZ7G02zWe00lYKYw7LR',
-                    'published_key' => 'pk_test_2Iu9vNpu2ROjYOb9KHDBa3Hb00KSavaClK',
+                    'secret_key' => env('STRIPE_SECRET_KEY'),
+                    'published_key' => env('STRIPE_PUBLISHED_KEY'),
                 ]),
                 'mode' => 'test',
                 'alias' => 'Stripe',
@@ -29,8 +29,8 @@ class PaymentGatewaySeeder extends Seeder
                 'title' => 'PayPal',
                 'name' => 'paypal',
                 'config' => json_encode([
-                    'client_id' => 'ASw2Ol4zJrd7UOYWz7Vjwv2ZBEZ9AXuF4aCbSXLXImOp8HaCFwGHCggJ1QBuzSoouGJ6vMncd9pMAtV9',
-                    'client_secret' => 'EA3d_eVh67xx4_vk1FYAsV75faeFvLVf1B6d2Rg9E4BfjXetw63k883MtSoVLi2v8P3bbW3tOJVFEKdt',
+                    'client_id' => env('PAYPAL_CLIENT_ID'),
+                    'client_secret' => env('PAYPAL_CLIENT_SECRET'),
                 ]),
                 'mode' => 'test',
                 'alias' => 'PayPal',
@@ -40,8 +40,8 @@ class PaymentGatewaySeeder extends Seeder
                 'title' => 'Razorpay',
                 'name' => 'razorpay',
                 'config' => json_encode([
-                    'key' => 'rzp_test_k23Mr4BskGqpBu',
-                    'secret' => 'LTrXh7U5xWeZoAHcqdhemFkg',
+                    'key' => env('RAZORPAY_KEY'),
+                    'secret' => env('RAZORPAY_SECRET'),
                 ]),
                 'mode' => 'test',
                 'alias' => 'Razorpay',
@@ -51,8 +51,8 @@ class PaymentGatewaySeeder extends Seeder
                 'title' => 'Paystack',
                 'name' => 'paystack',
                 'config' => json_encode([
-                    'public_key' => 'pk_test_0c871ddaa80aafd5b64f14390e0745a6c3c274bc',
-                    'secret_key' => 'sk_test_03c7e6762cf1772676272d4677e21e60323610aa',
+                    'public_key' => env('PAYSTACK_PUBLIC_KEY'),
+                    'secret_key' => env('PAYSTACK_SECRET_KEY'),
                     'machant_email' => '',
                 ]),
                 'mode' => 'test',
@@ -64,7 +64,7 @@ class PaymentGatewaySeeder extends Seeder
                 'name' => 'aamarpay',
                 'config' => json_encode([
                     'store_id' => 'aamarpaytest',
-                    'signature_key' => 'dbb74894e82415a2f7ff0ec3a97e4183',
+                    'signature_key' => env('AAMARPAY_SIGNATURE_KEY'),
                 ]),
                 'mode' => 'test',
                 'alias' => 'AamarPay',
@@ -76,8 +76,8 @@ class PaymentGatewaySeeder extends Seeder
                 'config' => json_encode([
                     'username' => 'sandboxTokenizedUser02',
                     'password' => 'sandboxTokenizedUser02@12345',
-                    'app_key' => '4f6o0cjiki2rfm34kfdadl1eqq',
-                    'app_secret_key' => '2is7hdktrekvrbljjh44ll3d9l1dtjo4pasmjvs5vl5qr3fug4b',
+                    'app_key' => env('BKASH_APP_KEY'),
+                    'app_secret_key' => env('BKASH_APP_SECRET_KEY'),
                 ]),
                 'mode' => 'test',
                 'alias' => 'Bkash',
@@ -89,7 +89,7 @@ class PaymentGatewaySeeder extends Seeder
                 'config' => json_encode([
                     'base_url' => 'https://secure-global.paytabs.com',
                     'profile_id' => '142160',
-                    'server_key' => 'S6J9R6JRLB-JJBGTHLGJK-GZWGDGZMJL',
+                    'server_key' => env('PAYTABS_SERVER_KEY'),
                     'currency' => 'USD',
                 ]),
                 'mode' => 'test',
