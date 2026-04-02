@@ -19,8 +19,8 @@ class SocialAuthSeeder extends Seeder
         $data = [
             [
                 'name' => 'Google',
-                'client_id' => $isLocal ? env('GOOGLE_CLIENT_ID') : null,
-                'client_secret' => $isLocal ? env('GOOGLE_CLIENT_SECRET') : null,
+                'client_id' => '',
+                'client_secret' => '',
                 'redirect' => 'postmessage',
                 'provider' => 'google',
                 'logo' => 'assets/social/google.svg',

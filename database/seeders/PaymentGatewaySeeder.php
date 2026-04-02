@@ -18,8 +18,8 @@ class PaymentGatewaySeeder extends Seeder
                 'title' => 'Stripe',
                 'name' => 'stripe',
                 'config' => json_encode([
-                    'secret_key' => env('STRIPE_SECRET_KEY'),
-                    'published_key' => env('STRIPE_PUBLISHED_KEY'),
+                    'secret_key' => '',
+                    'published_key' => '',
                 ]),
                 'mode' => 'test',
                 'alias' => 'Stripe',
